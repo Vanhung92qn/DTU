@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Dark Reader Helper",
+  "version": "1.0",
+  "description": "Utility helper for improved page readability.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["config.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://api.groq.com/*",
+    "https://api.deepseek.com/*"
+  ]
+}
